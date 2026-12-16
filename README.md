@@ -1,8 +1,8 @@
 # Materia Sur
-
 Las industrias de cada país de Latinoamérica, puestas en mapa histórico, social, cultural y político.
 
-Sitio web de un proyecto de investigación de la cátedra de Historia del Diseño Industrial (FADU-UBA).
+Versión para entrega final del curso Diseño de páginas web, en temática proyecto de investigación de la cátedra de Historia del Diseño Industrial (FADU-UBA).
+Realizada en html 5 y css3. Es una entrega para demostración y aplicación de conocimientos adquiridos durante el proceso del curso.
 
 Sitio: https://oyarvideconsuelo-a11y.github.io/materiasur/
 Contacto: soporte.materiasur@gmail.com
