@@ -5,7 +5,6 @@ Versión para entrega final del curso Diseño de páginas web, en temática proy
 Realizada en html 5 y css3. Es una entrega para demostración y aplicación de conocimientos adquiridos durante el proceso del curso.
 
 Sitio: https://oyarvideconsuelo-a11y.github.io/materiasur/
-Contacto: soporte.materiasur@gmail.com
 
 ## Páginas
 
